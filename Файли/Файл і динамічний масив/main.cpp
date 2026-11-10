@@ -19,7 +19,7 @@ int main() {
     fin.clear();
     fin.seekg(0);
 
-    
+            
     int *Mas = new int[n];
     for (int i = 0; i < n; i++) {
         fin >> Mas[i];
