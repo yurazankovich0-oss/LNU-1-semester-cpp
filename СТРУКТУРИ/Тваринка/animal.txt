@@ -1,0 +1,3 @@
+panda 130 3
+tiger 200 9
+mondey 40 17
