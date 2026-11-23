@@ -6,13 +6,12 @@
             "label": "C/C++: g++.exe build active file",
             "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
             "args": [
-                "-fdiagnostics-color=always",
-                "-g",
-                "main.cpp",
-                "Тваринка.cpp",
-                "-o",
-                "${fileDirname}\\main.exe"
-            ],
+             "-fdiagnostics-color=always",
+             "-g",
+             "${fileDirname}\\*.cpp",
+             "-o",
+             "${fileDirname}\\${fileDirnameBasename}.exe"
+              ],
             "options": {
                 "cwd": "${fileDirname}"
             },
