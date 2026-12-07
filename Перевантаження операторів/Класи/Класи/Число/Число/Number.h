@@ -23,4 +23,8 @@ public:
 
 	friend Number operator+(const Number&, const Number&);
 	Number operator*(const Number&);
+
+	friend Number operator++(Number&);
+	friend Number operator++(Number&,int n);
+	Number temp;
 };

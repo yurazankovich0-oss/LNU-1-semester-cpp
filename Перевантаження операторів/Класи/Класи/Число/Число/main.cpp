@@ -8,11 +8,11 @@ int main() {
 	if (a == b) cout << a;
 	else cout << b;
 
-	Number a, b, c;
-	cout << "a= "; cin >> a;
-	cout << "b= "; cin >> b;
-	c = a + b;
-	cout << c;
+	Number x("x", 5, 1);
+	cout << ++x << endl;
+	cout << x++ << endl;
+	cout << x << endl;
+	
 
 	return 0;
 }

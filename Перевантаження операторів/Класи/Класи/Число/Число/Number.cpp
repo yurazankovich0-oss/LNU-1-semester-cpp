@@ -46,3 +46,14 @@ bool operator!=(const Number& a, const Number& b) {
 	 Temp.value = value * N.value;
 	 return Temp;
  }
+
+ Number operator++(Number& a) {
+	 return a.value + 1;
+ }
+
+ Number operator++(Number& a, int n) {
+	 Number temp(a);
+	 a.value = a.value = 1;
+	 return temp;
+ }
+
