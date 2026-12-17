@@ -1,0 +1,18 @@
+# Build outputs and temporary files
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.obj
+*.tlog
+*.lastbuildstate
+*.ilk
+*.pdb
+*.exe
+*.dll
+*.log
+
+# Visual Studio cache / user files
+.vs/
+*.user
+*.suo
