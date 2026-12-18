@@ -18,12 +18,11 @@ public:
 	void SetValue(int, string, string);
 	void Output_About_Reys();
 	bool City_pruloty_spivpadae(const string&);
-	void Sort_Number_Arr(Flight arr[], int);
+	void Sort_Number_Arr(Flight arr[]);
 
 	friend istream& operator>>(istream&,Flight&);
-	friend ostream operator<<(ostream&,const Flight&);
+	friend ostream& operator<<(ostream&,const Flight&);
 	bool operator < (const Flight&);
 
-
-
 };
+

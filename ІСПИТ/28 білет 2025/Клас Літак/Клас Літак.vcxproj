@@ -125,6 +125,13 @@
   <ItemGroup>
     <ClInclude Include="Flight.h" />
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Flight.cpp" />
+    <ClCompile Include="Source.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Flight.txt" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
